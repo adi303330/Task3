@@ -1,0 +1,5 @@
+{
+  "name": "Daily Task Scheduler PWA",
+  "description": "An AI-powered Progressive Web Application to schedule and manage daily tasks with smart prioritization, analytics, and full offline functionality.",
+  "requestFramePermissions": []
+}
